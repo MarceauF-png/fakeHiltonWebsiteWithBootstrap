@@ -1,0 +1,36 @@
+body {
+    background: whitesmoke;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: < weight >;
+    font-style: normal;
+    padding-top: 70px;
+}
+
+.navbar {
+    background-color: white;
+}
+
+.btn-outline-success {
+    border-color: darkblue;
+    color: darkblue;
+}
+
+.btn-outline-success:hover {
+    background-color: darkblue;
+    color: white;
+}
+
+.bg-beige-translucent {
+    background-color: rgba(245, 245, 220, 0.7); /* beige clair avec 70% d'opacité */
+    padding: 1rem; /* un peu d'espace à l'intérieur */
+    border-radius: 0.5rem; /* coins arrondis */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* léger ombrage pour le relief */
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+}
+.story-hilton{
+    padding: 20px;
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:https="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap"
+          rel="stylesheet">
+    <title>site web avec bootstrap</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light navbar fixed-top">
+    <div class="container-fluid">
+        <figure>
+            <a
+                    href="http://localhost:63342/fake_websiteBOOTSTRAP/index.html?_ijt=k4jpllh9m9f3aa5jhvt88v75gr&_ij_reload=RELOAD_ON_SAVE"><img
+                    src="https://conventioneers.us/wp-content/uploads/bb-plugin/cache/unnamed-5-1-circle.jpg"
+                    style="width: 75px;height: 75px;border-radius: 10px;"></a>
+        </figure>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-5">
+                <a class="nav-link active ms-5 fs-5" aria-current="page" href="destinations.html">Destinations</a>
+                <a class="nav-link ms-5 fs-5" href="reserve.html">Réserver</a>
+                <a class="nav-link ms-5 fs-5" href="who_are_we.html">Qui sommes nous?</a>
+            </div>
+        </div>
+        <div class="d-flex flex-wrap align-items-center justify-content-between p-3">
+            <div class="dropdown me-4">
+                <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenu2"
+                        data-bs-toggle="dropdown"
+                        aria-expanded="false" style="background-color: darkblue">
+                    Changer de langue
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenu2">
+                    <li>
+                        <button class="dropdown-item" type="button">Anglais</button>
+                    </li>
+                    <li>
+                        <button class="dropdown-item" type="button">Allemand</button>
+                    </li>
+                    <li>
+                        <button class="dropdown-item" type="button">Russe</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <form class="d-flex flex-grow-1">
+            <input class="form-control me-2" type="search" placeholder="Trouver un hôtel" aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Recherchez</button>
+        </form>
+    </div>
+</nav>
+<main>
+    <section class="d-flex justify-content-center align-items-center">
+        <figure>
+            <img src="https://cerrudanria.com/wp-content/uploads/2018/09/HOTEL-HILTON.jpg"
+                 class="img fluid" style="width: 700px;" alt="...">
+        </figure>
+        <figure>
+            <img src="https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Hilton%20International/L/LONMETW/DSC_1785.jpg"
+                 class="img fluid" style="width: 600px;" alt="...">
+        </figure>
+    </section>
+    <div class="container my-5">
+        <div class="text-center">
+            <img src="https://logos-world.net/wp-content/uploads/2021/02/Hilton-Logo.png" style="width: 100px;"
+                 class="img fluid">
+            <h2 class="mb-4 text-center img fluid" style="color: darkblue">Réservez votre séjour</h2>
+        </div>
+        <form class="shadow-sm p-3">
+            <div class="row g-3">
+                <!-- Nom et Prénom -->
+                <div class="col-md-6">
+                    <label for="firstName" styl e="color: darkblue" class="form-label">Prénom</label>
+                    <input type="text" class="form-control" style="border-color: darkblue" id="firstName"
+                           placeholder="Votre prénom" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="lastName" style="color: darkblue" class="form-label">Nom</label>
+                    <input type="text" class="form-control" id="lastName" style="border-color: darkblue"
+                           placeholder="Votre nom" required>
+                </div>
+
+                <!-- Email et Téléphone -->
+                <div class="col-md-6">
+                    <label for="email" style="color: darkblue" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" style="border-color: darkblue"
+                           placeholder="exemple@mail.com" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="phone" style="color: darkblue" class="form-label">Téléphone</label>
+                    <input type="tel" class="form-control" id="phone" style="border-color: darkblue"
+                           placeholder="(+33) 6 12 34 56 78" required>
+                </div>
+
+                <!-- Dates -->
+                <div class="col-md-6">
+                    <label for="checkin" style="color: darkblue" class="form-label">Date d'arrivée</label>
+                    <input type="date" class="form-control" id="checkin" style="border-color: darkblue" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="checkout" style="color: darkblue" class="form-label">Date de départ</label>
+                    <input type="date" class="form-control" id="checkout" style="border-color: darkblue" required>
+                </div>
+
+                <!-- Nombre de chambres et personnes -->
+                <div class="col-md-6">
+                    <label for="rooms" style="color: darkblue" class="form-label">Nombre de chambres</label>
+                    <select class="form-select" id="rooms" style="border-color: darkblue" required>
+                        <option selected>Choisir...</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="guests" style="color: darkblue" class="form-label">Nombre de
+                        personnes</label>
+                    <select class="form-select" id="guests" style="border-color: darkblue" required>
+                        <option selected>Choisir...</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+
+                <!-- Type de chambre -->
+                <div class="col-12">
+                    <label for="roomType" style="color: darkblue" class="form-label">Type de chambre</label>
+                    <select class="form-select" id="roomType" style="border-color: darkblue" required>
+                        <option selected>Choisir...</option>
+                        <option value="standard">Standard</option>
+                        <option value="deluxe">Deluxe</option>
+                        <option value="suite">Suite</option>
+                    </select>
+                </div>
+
+                <!-- Message ou demandes spéciales -->
+                <div class="col-12">
+                    <label for="message" style="color: darkblue" class="form-label">Demandes
+                        spéciales</label>
+                    <textarea class="form-control" id="message" style="border-color: darkblue" rows="3"
+                              placeholder="Ex. : chambre côté mer, lit bébé, etc."></textarea>
+                </div>
+
+                <!-- Conditions -->
+                <div class="col-12">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="terms" required>
+                        <label class="form-check-label" style="color: black" for="terms">
+                            J'accepte les <a href="#">conditions générales</a>.
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Bouton -->
+                <div class="col-12 text-center">
+                    <button type="submit" style="background-color: darkblue"
+                            class="btn btn-primary btn-lg m-2 text-white">
+                        Réserver
+                        maintenant
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+</main>
+<footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <h5>Hilton</h5>
+                <p>Confort, luxe et modernité au cœur de la ville.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h5>Liens utiles</h5>
+                <ul class="list-unstyled">
+                    <li><a href="destinations.html" class="text-white text-decoration-none">Destinations</a></li>
+                    <li><a href="reserve.html" class="text-white text-decoration-none">Réserver</a></li>
+                    <li><a href="who_are_we.html" class="text-white text-decoration-none">Qui sommes nous?</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h5>Contact</h5>
+                <p>Email : info@hilton.com</p>
+                <p>Téléphone : +33 1 23 45 67 89</p>
+            </div>
+        </div>
+        <div class="text-center mt-3">
+            2025 Hilton Hotels. Tous droits réservés.
+        </div>
+    </div>
+</footer>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</html>
